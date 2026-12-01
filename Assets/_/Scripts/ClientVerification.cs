@@ -5,7 +5,7 @@ public class ClientVerification : MonoBehaviour
     [Header("Référence vers le Chaudron")]
     public Chaudron chaudronRef;
 
-    [Header("Réaction d'échec")]
+    [Header("Activation Fin Heureuse")]
     [SerializeField] private GameObject Damage;
 
     // Fonction appelée lorsqu'interraction avec client

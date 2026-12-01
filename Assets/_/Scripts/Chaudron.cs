@@ -46,6 +46,9 @@ public class Chaudron : MonoBehaviour
     public GameObject VarPotionVerte;
     public GameObject VarPotionEchec;
 
+    [Header("Réaction d'échec")]
+    [SerializeField] private GameObject Happy;
+
     // Permet le on click() des boutons ingrédients et récupérer la valeur de la variable
 
     // Niveau 1
@@ -155,10 +158,27 @@ public class Chaudron : MonoBehaviour
     {
         ResetPotions();
 
+        if ((slot1ChampignonOrange && slot2Placeholder) || (slot1Placeholder && slot2ChampignonOrange))
+        {
+            potionVerte = true;
+            Debug.Log("Ah! Est-ce que c'est la bonne potion? Succès");
+            if (Happy != null)
+            {
+                Happy.SetActive(true);
+            }
+
+            // Change la variable Potion Succès à TRUE
+            if (VarPotionVerte != null)
+            {
+                VarPotionVerte.SetActive(true);
+            }
+        }
+
+
+
         // RECETTE : Potion Verte (Jaune + Bleu, Champignon Mauve + Fleur Mauve, ou Champignon Orange + Placeholder)
-        if ((slot1Jaune && slot2Bleu) || (slot1Bleu && slot2Jaune) ||
-            (slot1ChampignonMauve && slot2FleurMauve) || (slot1FleurMauve && slot2ChampignonMauve) ||
-            (slot1ChampignonOrange && slot2Placeholder) || (slot1Placeholder && slot2ChampignonOrange))
+        else if ((slot1Jaune && slot2Bleu) || (slot1Bleu && slot2Jaune) ||
+            (slot1ChampignonMauve && slot2FleurMauve) || (slot1FleurMauve && slot2ChampignonMauve))
         {
             potionVerte = true;
             Debug.Log("Ah! Est-ce que c'est la bonne potion? Succès");
