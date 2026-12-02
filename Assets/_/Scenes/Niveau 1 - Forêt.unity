@@ -6014,7 +6014,7 @@ Transform:
   m_GameObject: {fileID: 422193740}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.20000023, y: 0.44500005, z: -2.1369758}
+  m_LocalPosition: {x: 0.4000002, y: 0.44500005, z: -2.072792}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -13390,7 +13390,7 @@ Transform:
   m_GameObject: {fileID: 872543791}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.20000023, y: 0.44500005, z: -2.1369758}
+  m_LocalPosition: {x: 0.4000002, y: 0.44500005, z: -2.072792}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -13426,7 +13426,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Unity.Cinemachine::Unity.Cinemachine.CinemachineThirdPersonFollow
   Damping: {x: 0.1, y: 0.25, z: 0.3}
-  ShoulderOffset: {x: 1, y: 0, z: 0}
+  ShoulderOffset: {x: 2, y: 0, z: 0}
   VerticalArmLength: 0
   CameraSide: 0.6
   CameraDistance: 4
