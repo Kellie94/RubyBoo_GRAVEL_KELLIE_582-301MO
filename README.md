@@ -1,7 +1,7 @@
 **Kellie Gravel**
-Interactivité ludique | 2026
-Techniques d'intégration multimédias
-Collège Montmorency
+Interactivité ludique | 2026 <br>
+Techniques d'intégration multimédias <br>
+Collège Montmorency <br>
 
 
 ## Crédits
