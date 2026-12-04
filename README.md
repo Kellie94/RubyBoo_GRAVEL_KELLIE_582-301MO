@@ -4,6 +4,15 @@ Interactivité ludique | 2026 <br>
 Techniques d'intégration multimédias <br>
 Collège Montmorency <br>
 
+## Jeu
+
+URL: https://evilquinzel.itch.io/ruby-boo
+
+## Commandes
+
+**WASD :** Pour se déplacer <br>
+**E :** Pour interagir avec l'environnement <br>
+**Souris:** Pour bouger la caméra <br>
 
 ## Crédits
 
