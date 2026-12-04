@@ -5,6 +5,9 @@ Techniques d'intégration multimédias <br>
 Collège Montmorency <br>
 
 ## Jeu
+**Ruby Boo!** est une jeu de cherche et trouve dans un décor fantastique.
+
+Vous incarnez, Ruby Boo, une apprentie sorcière qui veut reprendre l'apothicaire de sa grand-maman. Pour ce faire, vous devez conserver la confiance de sa clientèle en faisant les potions appropriés aux demandes.
 
 URL: https://evilquinzel.itch.io/ruby-boo
 
