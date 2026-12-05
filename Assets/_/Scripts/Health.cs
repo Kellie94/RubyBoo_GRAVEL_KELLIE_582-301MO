@@ -60,6 +60,8 @@ public class Health : MonoBehaviour
         if (bar != null) fullWidth = bar.sizeDelta.x;
         barValue = value;
         Display();
+
+        if (bar != null) DisplayBar();
     }
 
     void Update()

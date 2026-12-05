@@ -58,12 +58,26 @@ public class ClientVerification : MonoBehaviour
         chaudronRef.potionVerte = false;
         chaudronRef.potionEchec = false;
 
-        // Vide les slots d'ingrédients pour recommencer
+        // Vide le Slot 1 (Niveaux 1, 2 et 3)
         chaudronRef.slot1Rouge = false;
         chaudronRef.slot1Jaune = false;
         chaudronRef.slot1Bleu = false;
+        chaudronRef.slot1ChampignonMauve = false;
+        chaudronRef.slot1FleurMauve = false;
+        chaudronRef.slot1Citrouille = false;
+        chaudronRef.slot1ChampignonOrange = false;
+        chaudronRef.slot1Placeholder = false;
+        chaudronRef.slot1Placeholder2 = false;
+
+        // Vide le Slot 2 (Niveaux 1, 2 et 3)
         chaudronRef.slot2Rouge = false;
         chaudronRef.slot2Jaune = false;
         chaudronRef.slot2Bleu = false;
+        chaudronRef.slot2ChampignonMauve = false;
+        chaudronRef.slot2FleurMauve = false;
+        chaudronRef.slot2Citrouille = false;
+        chaudronRef.slot2ChampignonOrange = false;
+        chaudronRef.slot2Placeholder = false;
+        chaudronRef.slot2Placeholder2 = false;
     }
 }

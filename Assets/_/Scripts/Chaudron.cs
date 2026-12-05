@@ -46,8 +46,11 @@ public class Chaudron : MonoBehaviour
     public GameObject VarPotionVerte;
     public GameObject VarPotionEchec;
 
-    [Header("Réaction d'échec")]
+    [Header("Réaction de succès")]
     [SerializeField] private GameObject Happy;
+
+    [Header("Référence vers le CursorManager")]
+    public CursorManager cursorManager;
 
     // Permet le on click() des boutons ingrédients et récupérer la valeur de la variable
 
@@ -164,6 +167,7 @@ public class Chaudron : MonoBehaviour
             Debug.Log("Ah! Est-ce que c'est la bonne potion? Succès");
             if (Happy != null)
             {
+                if (cursorManager != null) cursorManager.AfficherCurseur();
                 Happy.SetActive(true);
             }
 
