@@ -41,16 +41,7 @@ public class Chaudron : MonoBehaviour
     [Header("2. Résultats des potions (Booléens)")]
     public bool potionEchec = false;
     public bool potionVerte = false;
-
-    [Header("2. Les variables des potions")]
-    public GameObject VarPotionVerte;
-    public GameObject VarPotionEchec;
-
-    [Header("Réaction de succès")]
-    [SerializeField] private GameObject Happy;
-
-    [Header("Référence vers le CursorManager")]
-    public CursorManager cursorManager;
+    public bool potionVictoire = false;
 
     // Permet le on click() des boutons ingrédients et récupérer la valeur de la variable
 
@@ -163,22 +154,9 @@ public class Chaudron : MonoBehaviour
 
         if ((slot1ChampignonOrange && slot2Placeholder) || (slot1Placeholder && slot2ChampignonOrange))
         {
-            potionVerte = true;
+            potionVictoire = true;
             Debug.Log("Ah! Est-ce que c'est la bonne potion? Succès");
-            if (Happy != null)
-            {
-                if (cursorManager != null) cursorManager.AfficherCurseur();
-                Happy.SetActive(true);
-            }
-
-            // Change la variable Potion Succès à TRUE
-            if (VarPotionVerte != null)
-            {
-                VarPotionVerte.SetActive(true);
-            }
         }
-
-
 
         // RECETTE : Potion Verte (Jaune + Bleu, Champignon Mauve + Fleur Mauve, ou Champignon Orange + Placeholder)
         else if ((slot1Jaune && slot2Bleu) || (slot1Bleu && slot2Jaune) ||
@@ -186,22 +164,12 @@ public class Chaudron : MonoBehaviour
         {
             potionVerte = true;
             Debug.Log("Ah! Est-ce que c'est la bonne potion? Succès");
-
-            // Change la variable Potion Succès à TRUE
-            if (VarPotionVerte != null)
-            {
-                VarPotionVerte.SetActive(true);
-            }
         }
         // SI AUCUNE RECETTE NE CORRESPOND : Potion d'échec
         else
         {
             potionEchec = true;
             Debug.Log("Oh! Est-ce le bon mélange? Échec");
-            if (VarPotionEchec != null)
-            {
-                VarPotionEchec.SetActive(true);
-            }
         }
     }
 

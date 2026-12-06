@@ -8,6 +8,9 @@ public class ClientVerification : MonoBehaviour
     [Header("Activation Fin Heureuse")]
     [SerializeField] private GameObject Damage;
 
+    [Header("Réaction de succès")]
+    [SerializeField] private GameObject Happy;
+
     // Fonction appelée lorsqu'interraction avec client
     public void InteragirAvecClient()
     {
@@ -17,23 +20,34 @@ public class ClientVerification : MonoBehaviour
             return;
         }
 
-        // 1. Vérification potion verte
-        if (chaudronRef.potionVerte)
+        if (chaudronRef.potionVictoire)
         {
-            Debug.Log("Le client reçoit la Potion Verte ! Merci !");
+            Debug.Log("Le client reçoit la Potion Victoire ! Wow !");
 
-            // Mettez votre logique de succès ici (ex: donner des points, faire partir le client)
+            // Mettez votre logique de succès
+            Happy.SetActive(true);
 
             // Remettre le chaudron vide
             ResetChaudronEtPotions();
         }
-        // 2. Sinon, vérification échec
+
+        // 2. Sinon, vérification potion verte
+        else if (chaudronRef.potionVerte)
+        {
+            Debug.Log("Le client reçoit la Potion Verte ! Merci !");
+
+            // Mettez votre logique de succès
+
+            // Remettre le chaudron vide
+            ResetChaudronEtPotions();
+        }
+        // 3. Sinon, vérification échec
         else if (chaudronRef.potionEchec)
         {
             Debug.Log("Le client reçoit une potion ratée... Beurk !");
 
 
-            // Mettez votre logique d'échec ici (ex: baisser la patience du client)
+            // Mettez votre logique d'échec
             if (Damage != null)
             {
                 Damage.SetActive(true);
@@ -50,10 +64,6 @@ public class ClientVerification : MonoBehaviour
     // Après client prend potion, on remet les variables à false
     void ResetChaudronEtPotions()
     {
-        // Cache les objets visuels des potions
-        if (chaudronRef.VarPotionVerte != null) chaudronRef.VarPotionVerte.SetActive(false);
-        if (chaudronRef.VarPotionEchec != null) chaudronRef.VarPotionEchec.SetActive(false);
-
         // Remet les booléens à false
         chaudronRef.potionVerte = false;
         chaudronRef.potionEchec = false;
