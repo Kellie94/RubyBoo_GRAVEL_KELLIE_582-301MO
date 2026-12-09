@@ -33605,6 +33605,9 @@ GameObject:
   - component: {fileID: 1976346370}
   - component: {fileID: 1976346369}
   - component: {fileID: 1976346368}
+  - component: {fileID: 1976346380}
+  - component: {fileID: 1976346378}
+  - component: {fileID: 1976346377}
   m_Layer: 0
   m_Name: watcher_niv_2
   m_TagString: Untagged
@@ -33774,6 +33777,9 @@ MonoBehaviour:
   - {fileID: 1976346370}
   - {fileID: 1976346369}
   - {fileID: 1976346368}
+  - {fileID: 1976346380}
+  - {fileID: 1976346378}
+  - {fileID: 1976346377}
   exitActions: []
   holdTime: 0
   afterTrigger: 3
@@ -33782,6 +33788,51 @@ MonoBehaviour:
   hintTargetMode: 1
   hintRenderer: {fileID: 0}
   hintMaterial: {fileID: 0}
+--- !u!114 &1976346377
+MonoBehaviour:
+  m_ObjectHideFlags: 2
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1976346366}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 275f95c71dc6d4da5b0b56be350fa878, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.GameObjectAction
+  targetMode: 1
+  target: {fileID: 149374214}
+  operation: 1
+--- !u!114 &1976346378
+MonoBehaviour:
+  m_ObjectHideFlags: 2
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1976346366}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 275f95c71dc6d4da5b0b56be350fa878, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.GameObjectAction
+  targetMode: 1
+  target: {fileID: 746601038}
+  operation: 1
+--- !u!114 &1976346380
+MonoBehaviour:
+  m_ObjectHideFlags: 2
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1976346366}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 275f95c71dc6d4da5b0b56be350fa878, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.GameObjectAction
+  targetMode: 1
+  target: {fileID: 808339951}
+  operation: 1
 --- !u!1001 &1977397196
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -35043,6 +35094,7 @@ GameObject:
   - component: {fileID: 2079926147}
   - component: {fileID: 2079926146}
   - component: {fileID: 2079926145}
+  - component: {fileID: 2079926148}
   m_Layer: 0
   m_Name: watcher_grand-maman
   m_TagString: Untagged
@@ -35082,6 +35134,7 @@ MonoBehaviour:
   actions:
   - {fileID: 2079926146}
   - {fileID: 2079926145}
+  - {fileID: 2079926148}
   exitActions: []
   holdTime: 0
   afterTrigger: 3
@@ -35140,6 +35193,21 @@ MonoBehaviour:
   intThreshold: 0
   boolThreshold: 1
   stringThreshold: 
+--- !u!114 &2079926148
+MonoBehaviour:
+  m_ObjectHideFlags: 2
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2079926142}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 275f95c71dc6d4da5b0b56be350fa878, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.GameObjectAction
+  targetMode: 1
+  target: {fileID: 1863954679}
+  operation: 1
 --- !u!1001 &2082014080
 PrefabInstance:
   m_ObjectHideFlags: 0
