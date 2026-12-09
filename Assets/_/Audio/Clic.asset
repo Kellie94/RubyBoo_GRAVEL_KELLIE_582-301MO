@@ -1,0 +1,82 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1233149941 &-8905944468788310330
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: MUSCKeyd_Boite a musique sol 1 (ID 1871)_LaSonotheque.fr_{-8905944468788310330}
+  m_AudioClip: {fileID: 8300000, guid: 8eb584f469f1e944592256eeff94349f, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &22228648315486894
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: MUSCKeyd_Boite a musique do 1 (ID 1867)_LaSonotheque.fr_{22228648315486894}
+  m_AudioClip: {fileID: 8300000, guid: e93f4745499555140a7d86653670b4f6, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &203675072539399171
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: MUSCKeyd_Boite a musique red 1 (ID 1869)_LaSonotheque.fr_{203675072539399171}
+  m_AudioClip: {fileID: 8300000, guid: cb0d194e6f1c91949b2299792058cf04, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &2418991014712493091
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: MUSCKeyd_Boite a musique fa 1 (ID 1870)_LaSonotheque.fr_{2418991014712493091}
+  m_AudioClip: {fileID: 8300000, guid: 4a9a477dadaf9be4db966a76fbff31eb, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &3651620855994572240
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: MUSCKeyd_Boite a musique lad 1 (ID 1866)_LaSonotheque.fr_{3651620855994572240}
+  m_AudioClip: {fileID: 8300000, guid: 98f7e7141ca9c3747a9f1bb9efbee484, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1307931743 &6418180475301049370
+AudioRandomContainer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Clic
+  m_Volume: 0
+  m_Pitch: 0
+  m_AutomaticTriggerTime: 0
+  m_LoopCount: 1
+  m_VolumeRandomizationRange: {x: 0, y: 0}
+  m_PitchRandomizationRange: {x: 0, y: 0}
+  m_AutomaticTriggerTimeRandomizationRange: {x: 0, y: 0}
+  m_LoopCountRandomizationRange: {x: 0, y: 0}
+  m_Elements:
+  - {fileID: 22228648315486894}
+  - {fileID: 2418991014712493091}
+  - {fileID: 3651620855994572240}
+  - {fileID: 203675072539399171}
+  - {fileID: -8905944468788310330}
+  m_AvoidRepeatingLast: 0
+  m_PlaybackMode: 1
+  m_TriggerMode: 0
+  m_AutomaticTriggerMode: 1
+  m_LoopMode: 2
+  m_VolumeRandomizationEnabled: 0
+  m_PitchRandomizationEnabled: 0
+  m_AutomaticTriggerTimeRandomizationEnabled: 0
+  m_LoopCountRandomizationEnabled: 0
