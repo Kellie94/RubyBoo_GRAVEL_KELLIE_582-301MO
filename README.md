@@ -54,8 +54,13 @@ Dungeon Pack URL: https://kaylousberg.itch.io/kaykit-dungeon-pack <br>
 Licence: CC0
 
 **Kenney** <br>
-Cursor Pack URL: https://kenney.nl/assets/cursor-pack
+Cursor Pack URL: https://kenney.nl/assets/cursor-pack <br>
+UI Pack - Adventure URL: https://kenney.nl/assets/ui-pack-adventure <br>
 Licence: CC0
+
+**RORU Game Studio** 
+Low Poy Hand Painted Rat (Now Free) URL: https://assetstore.unity.com/packages/3d/characters/animals/mammals/low-poy-hand-painted-rat-now-free-94612 <br>
+Licence: Standard Unity Asset Store EULA
 
 **Bearry** <br>
 Images de fin victoire et échec réalisés par Jessie Gravel URL vers Instagram : https://www.instagram.com/bearry.art/ <br>
