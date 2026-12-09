@@ -63,6 +63,29 @@ Licence:
 
 ### SON
 Pixabay
+Gavin Mogensen <br>
+SFX - Instrument Noise - A Fail, or Unexpected Event Sound Effect URL: https://pixabay.com/fr/sound-effects/musical-sfx-instrument-noise-a-fail-or-unexpected-event-AMB <br>
+AMB - Lonely Desolate World Remixed - Ambient Background Track URL: https://pixabay.com/fr/sound-effects/musical-amb-lonely-desolate-world-remixed-ambient-background-track-562363/ <br>
+Advik Singh <br>
+Victory Chime URL: https://pixabay.com/fr/sound-effects/musical-victory-chime-366449/ <br>
+leberch <br>
+Emotional Piano URL: https://pixabay.com/fr/music/ambiant-emotional-piano-626822/ <br>
+Peaceful Piano URL: https://pixabay.com/fr/music/ambiant-peaceful-piano-626035/ <br>
+Pouring Drink Sound Effect by Rea URL: https://pixabay.com/fr/sound-effects/m%C3%A9nage-pouring-drink-sound-effect-by-rea-102018/ <br>
+
+La Sonothèque (Joseph Sardin)
+Petit bouillon dans une marmite URL: https://lasonotheque.org/petit-bouillon-dans-une-marmite-s0492.html#google_vignette <br>
+Boite à musique Do URL: https://lasonotheque.org/boite-a-musique-do-1-s1867.html <br>
+Boite à musique Sol URL: https://lasonotheque.org/boite-a-musique-sol-1-s1871.html <br>
+Boite à musique Ré URL: https://lasonotheque.org/boite-a-musique-red-1-s1869.html <br>
+Boite à musique Fa URL: https://lasonotheque.org/boite-a-musique-fa-1-s1870.html <br>
+Boite à musique La URL: https://lasonotheque.org/boite-a-musique-lad-1-s1866.html <br>
+Triangle #1 URL https://lasonotheque.org/triangle-1-s1687.html <br>
+Triangle étouffé #1 URL https://lasonotheque.org/triangle-etouffe-1-s1690.html <br>
+Triangle #2 URL https://lasonotheque.org/triangle-2-s1688.html <br>
+Triangle #3 URL https://lasonotheque.org/triangle-3-s1689.html <br>
+Sonnette de comptoir #3 URL: https://lasonotheque.org/sonnette-de-comptoir-3-s2531.html <br>
+Licence: CC0
 
 ### POLICE
 **Google Font** <br>
