@@ -54,8 +54,13 @@ Dungeon Pack URL: https://kaylousberg.itch.io/kaykit-dungeon-pack <br>
 Licence: CC0
 
 **Kenney** <br>
-Cursor Pack URL: https://kenney.nl/assets/cursor-pack
+Cursor Pack URL: https://kenney.nl/assets/cursor-pack <br>
+UI Pack - Adventure URL: https://kenney.nl/assets/ui-pack-adventure <br>
 Licence: CC0
+
+**RORU Game Studio** 
+Low Poy Hand Painted Rat (Now Free) URL: https://assetstore.unity.com/packages/3d/characters/animals/mammals/low-poy-hand-painted-rat-now-free-94612 <br>
+Licence: Standard Unity Asset Store EULA
 
 **Bearry** <br>
 Images de fin victoire et échec réalisés par Jessie Gravel URL vers Instagram : https://www.instagram.com/bearry.art/ <br>
@@ -72,6 +77,8 @@ leberch <br>
 Emotional Piano URL: https://pixabay.com/fr/music/ambiant-emotional-piano-626822/ <br>
 Peaceful Piano URL: https://pixabay.com/fr/music/ambiant-peaceful-piano-626035/ <br>
 Pouring Drink Sound Effect by Rea URL: https://pixabay.com/fr/sound-effects/m%C3%A9nage-pouring-drink-sound-effect-by-rea-102018/ <br>
+Rat Squeaks 1 FX URL: https://pixabay.com/fr/sound-effects/nature-rat-squeaks-1-fx-396297/
+Rat Squeaks 4 FX URL: https://pixabay.com/fr/sound-effects/nature-rat-squeaks-4-fx-396298/
 
 La Sonothèque (Joseph Sardin)
 Petit bouillon dans une marmite URL: https://lasonotheque.org/petit-bouillon-dans-une-marmite-s0492.html#google_vignette <br>
