@@ -7,13 +7,14 @@ Collège Montmorency <br>
 ## Jeu
 **Ruby Boo!** est une jeu de cherche et trouve dans un décor fantastique.
 
-Vous incarnez, Ruby Boo, une apprentie sorcière qui veut reprendre l'apothicaire de sa grand-maman. Pour ce faire, vous devez conserver la confiance de sa clientèle en faisant les potions appropriés aux demandes.
+Vous incarnez, Ruby Boo, une apprentie sorcière qui veut reprendre l'apothicaire de sa grand-maman. Pour ce faire, vous devez conserver la confiance de sa clientèle en faisant des potions appropriées aux demandes.
 
 URL: https://evilquinzel.itch.io/ruby-boo
 
 ## Commandes
 
 **WASD :** Pour se déplacer <br>
+**SHIFT:** Pour courir <br>
 **E :** Pour interagir avec l'environnement <br>
 **Souris:** Pour bouger la caméra <br>
 
@@ -49,6 +50,14 @@ Licence: Standard Unity Asset Store EULA, Extension Asset
 Poly Halloween Pack URL: https://assetstore.unity.com/packages/3d/props/poly-halloween-pack-236625 <br>
 Licence: Standard Unity Asset Store EULA, Extension Asset
 
+**RORU Game Studio** 
+Low Poy Hand Painted Rat (Now Free) URL: https://assetstore.unity.com/packages/3d/characters/animals/mammals/low-poy-hand-painted-rat-now-free-94612 <br>
+Licence: Standard Unity Asset Store EULA
+
+**TeKniKo** <br>
+Ten Power-Ups URL: https://assetstore.unity.com/packages/3d/props/ten-power-ups-217666 <br>
+Licence:Standard Unity Asset Store EULA
+
 **KayKit** <br>
 Dungeon Pack URL: https://kaylousberg.itch.io/kaykit-dungeon-pack <br>
 Licence: CC0
@@ -58,22 +67,15 @@ Cursor Pack URL: https://kenney.nl/assets/cursor-pack <br>
 UI Pack - Adventure URL: https://kenney.nl/assets/ui-pack-adventure <br>
 Licence: CC0
 
-**RORU Game Studio** 
-Low Poy Hand Painted Rat (Now Free) URL: https://assetstore.unity.com/packages/3d/characters/animals/mammals/low-poy-hand-painted-rat-now-free-94612 <br>
-Licence: Standard Unity Asset Store EULA
-
 **Bearry** <br>
 Images de fin victoire et échec réalisés par Jessie Gravel URL vers Instagram : https://www.instagram.com/bearry.art/ <br>
-Licence: 
+Licence: Tous droits réservés à Jessie Gravel
 
 ### SON
 Pixabay
-Gavin Mogensen <br>
 SFX - Instrument Noise - A Fail, or Unexpected Event Sound Effect URL: https://pixabay.com/fr/sound-effects/musical-sfx-instrument-noise-a-fail-or-unexpected-event-AMB <br>
 AMB - Lonely Desolate World Remixed - Ambient Background Track URL: https://pixabay.com/fr/sound-effects/musical-amb-lonely-desolate-world-remixed-ambient-background-track-562363/ <br>
-Advik Singh <br>
 Victory Chime URL: https://pixabay.com/fr/sound-effects/musical-victory-chime-366449/ <br>
-leberch <br>
 Emotional Piano URL: https://pixabay.com/fr/music/ambiant-emotional-piano-626822/ <br>
 Peaceful Piano URL: https://pixabay.com/fr/music/ambiant-peaceful-piano-626035/ <br>
 Pouring Drink Sound Effect by Rea URL: https://pixabay.com/fr/sound-effects/m%C3%A9nage-pouring-drink-sound-effect-by-rea-102018/ <br>
