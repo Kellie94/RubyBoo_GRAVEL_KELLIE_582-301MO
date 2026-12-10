@@ -13,7 +13,7 @@ public class ClientVerification : MonoBehaviour
     [SerializeField] private GameObject Happy;
 
     [Header("Audio")]
-    [SerializeField] private AudioSource audioSource;
+    [SerializeField] private AudioSource audioSucces;
 
     // Fonction appelée lorsqu'interraction avec client
     public void InteragirAvecClient()
@@ -31,9 +31,9 @@ public class ClientVerification : MonoBehaviour
             // Mettez votre logique de succès
             Happy.SetActive(true);
 
-            if (audioSource != null)
+            if (audioSucces != null)
             {
-                audioSource.Play();
+                audioSucces.Play();
             }
 
             // Remettre le chaudron vide
@@ -46,6 +46,11 @@ public class ClientVerification : MonoBehaviour
             Debug.Log("Le client reçoit la Potion Verte ! Merci !");
 
             // Mettez votre logique de succès
+
+            if (audioSucces != null)
+            {
+                audioSucces.Play();
+            }
 
             // Remettre le chaudron vide
             ResetChaudronEtPotions();
