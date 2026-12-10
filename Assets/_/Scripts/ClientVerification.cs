@@ -1,5 +1,6 @@
 using UnityEngine;
 
+
 public class ClientVerification : MonoBehaviour
 {
     [Header("Référence vers le Chaudron")]
@@ -10,6 +11,9 @@ public class ClientVerification : MonoBehaviour
 
     [Header("Réaction de succès")]
     [SerializeField] private GameObject Happy;
+
+    [Header("Audio")]
+    [SerializeField] private AudioSource audioSource;
 
     // Fonction appelée lorsqu'interraction avec client
     public void InteragirAvecClient()
@@ -26,6 +30,11 @@ public class ClientVerification : MonoBehaviour
 
             // Mettez votre logique de succès
             Happy.SetActive(true);
+
+            if (audioSource != null)
+            {
+                audioSource.Play();
+            }
 
             // Remettre le chaudron vide
             ResetChaudronEtPotions();
@@ -65,6 +74,7 @@ public class ClientVerification : MonoBehaviour
     void ResetChaudronEtPotions()
     {
         // Remet les booléens à false
+        chaudronRef.potionVictoire = false;
         chaudronRef.potionVerte = false;
         chaudronRef.potionEchec = false;
 
